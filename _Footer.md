@@ -1,0 +1,2 @@
+---
+🌱☀️ [PhoteoSync](https://github.com/y-ookuma/PhoteoSync) ｜ BSD 3-Clause License ｜ 気象データ: [Open-Meteo](https://open-meteo.com/)（CC BY 4.0） ｜ [Issuesで質問・報告](https://github.com/y-ookuma/PhoteoSync/issues)
